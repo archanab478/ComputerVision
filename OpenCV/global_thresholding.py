@@ -5,9 +5,13 @@ import os
 import matplotlib.pyplot as plt
 
 image_path = os.path.join('.','OpenCV/data','deer.jpg')
-img = cv2.imread(image_path)  # Read the image in grayscale  
+img = cv2.imread(image_path,0)  # Read the image in grayscale  
 
 _, thresh_binary = cv2.threshold(img, 127, 255, cv2.THRESH_BINARY)
+cv2.imshow("Binary Threshold", thresh_binary)
+thresh = cv2.blur(thresh_binary,(10,10))
+_, thresh_binary = cv2.threshold(img, 127, 255, cv2.THRESH_BINARY)
+cv2.imshow("Blurred Binary Threshold", thresh)
 _, thresh_binary_inv = cv2.threshold(img, 127, 255, cv2.THRESH_BINARY_INV)
 _, thresh_trunc = cv2.threshold(img, 127, 255, cv2.THRESH_TRUNC)
 _, thresh_tozero = cv2.threshold(img, 127, 255, cv2.THRESH_TOZERO)
