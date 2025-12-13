@@ -4,7 +4,7 @@ import cv2
 import os       
 import matplotlib.pyplot as plt
 
-image_path = os.path.join('.','OpenCV/data','life.jpg')
+image_path = os.path.join('.','OpenCV/data','deer.jpg')
 img = cv2.imread(image_path)  # Read the image in grayscale  
 
 _, thresh_binary = cv2.threshold(img, 127, 255, cv2.THRESH_BINARY)
