@@ -1,6 +1,7 @@
 import cv2
-
-read_video = cv2.VideoCapture("C:\\Users\\Archana\\Documents\\Personal\\Anand weddding\\videos\\02 Mahila Sangeet.mp4")
+import os
+video_path = os.path.join('.','OpenCV/data','nature.mp4')
+read_video = cv2.VideoCapture(video_path)
 
 ret = True
 while ret:  

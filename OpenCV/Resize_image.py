@@ -1,7 +1,8 @@
 import cv2
 import os
-resize_image =  cv2.imread("C:\\Users\\Archana\\Pictures\\Saibaba.jpg")
-resized_image = cv2.resize(resize_image, (600,400))
+image_path = os.path.join('.','OpenCV/data','life.jpg') 
+resize_image =  cv2.imread(image_path)
+resized_image = cv2.resize(resize_image, (400,200))
 print("Original image size",resize_image.shape)
 print("Resized Image size", resized_image.shape)
 cv2.imshow("original Image", resize_image)    

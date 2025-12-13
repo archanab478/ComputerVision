@@ -1,6 +1,7 @@
 import cv2
-
-read_image = cv2.imread("C:\\Users\\Archana\\Pictures\\Saibaba.jpg")
+import os
+image_path = os.path.join('.','OpenCV/data','life.jpg') 
+read_image = cv2.imread(image_path)
 cv2.imshow("Reading Image", read_image)
 cv2.waitKey(0)
 cv2.destroyAllWindows()
